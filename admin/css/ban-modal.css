@@ -1,0 +1,73 @@
+
+
+#banModal.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+#banModal .modal-content {
+    background: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+#banModal h3 {
+    margin: 0 0 20px;
+    color: #333;
+}
+
+#banModal label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+#banModal textarea#banReason {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #3b8beb;
+    border-radius: 6px;
+    resize: none;
+    font-family: inherit;
+        font-size: 0.8em;
+}
+
+#banModal .checkbox-label {
+    margin: 20px 0 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+#banModal .ban-until-input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #3b8beb;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 0.8em;
+}
+
+.modal-actions {
+    margin-top: 25px;
+    text-align: right;
+}
+
+@media (max-width: 576px) {
+    #banModal .modal-content {
+        margin: 10% auto;
+        padding: 15px;
+    }
+}

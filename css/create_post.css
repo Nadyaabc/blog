@@ -1,0 +1,260 @@
+@import url('common.css');
+@import url('buttons.css');
+.create-post-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.create-post-container h2 {
+    text-align: center;
+    margin: 0 0 1.5rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.field {
+    margin-bottom: 1.2rem;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95em;
+}
+
+.field input[type="text"],
+.field textarea,
+.field select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1.5px solid #8590aa;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+    outline: none;
+    border-color: #3b8beb;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.15);
+}
+
+.field small {
+    display: block;
+    margin-top: 0.4rem;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.field input[type="file"] {
+    padding: 0.5rem 0;
+    border: none;
+    
+    font-family: 'Open Sans', sans-serif;
+}
+.file-preview {
+    margin-top: 0.75rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 0.75rem;
+}
+
+.file-item {
+    background: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    border: 1px solid #e1e4e8;
+}
+
+.file-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.file-icon {
+    display: inline-block;
+    background: #e9ecef;
+    padding: 4px 6px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+.file-icon {
+    background: #3b8beb;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid transparent;
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.alert {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.alert.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert.error {
+    background: #ffc7d2;
+    color: #000;
+    border: 1px solid #8590aa;
+}
+
+.alert ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.alert-link {
+    color: #c4dbf6;
+
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.alert-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Адаптивность */
+@media (max-width: 480px) {
+    .create-post-container {
+        margin: 1rem;
+        padding: 1rem;
+    }
+    .actions {
+        flex-direction: column;
+    }
+}
+.post-media-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.post-media-grid img,
+.post-media-grid video,
+.post-media-grid audio {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.post-media-grid video,
+.post-media-grid audio {
+    background: #000;
+}
+
+.existing-media {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.media-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 8px;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.media-item.removing {
+    opacity: 0.5;
+    background: #ffeaea;
+    border: 1px dashed #dc3545;
+}
+
+.media-item img,
+.media-item video,
+.media-item audio {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.media-item video,
+.media-item audio {
+    width: 200px;
+    height: auto;
+}
+
+.media-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.media-info strong {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.9rem;
+}
+
+.remove-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #dc3545;
+    cursor: pointer;
+    user-select: none;
+}
+
+.remove-checkbox input {
+    margin: 0;
+}
+
+.remove-checkbox span {
+    font-weight: 500;
+}

@@ -1,0 +1,62 @@
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+.admin-table th {
+    background: #3b8beb;
+    color: #fff;
+    padding: 14px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.admin-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+.admin-table tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-table tr:hover td {
+    background: #f5faff;
+}
+
+.admin-table td:nth-child(5) {  
+    max-width: 300px;           
+    word-wrap: break-word;     
+    overflow-wrap: break-word; 
+    white-space: normal;       
+    line-height: 1.5;       
+    padding: 12px 14px;        
+}
+
+.admin-table .reason-cell {
+    position: relative;
+    padding-right: 30px;
+}
+
+.admin-table .reason-cell::after {
+    content: '...';
+    position: absolute;
+    right: 10px;
+    bottom: 8px;
+    background: #fff;
+    padding-left: 6px;
+    color: #e74c3c;
+    font-weight: bold;
+    display: none;
+}
+
+.admin-table .reason-cell.truncated::after {
+    display: block;
+}

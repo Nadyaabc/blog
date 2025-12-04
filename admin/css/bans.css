@@ -1,0 +1,30 @@
+
+.ban-table-container {
+    margin: 0 auto;
+    max-width: 1100px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.ban-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ban-table th {
+    background: #3b8beb;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.ban-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.banned-row {
+    background: #ffe3e3 !important;
+}

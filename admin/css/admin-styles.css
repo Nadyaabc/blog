@@ -1,0 +1,30 @@
+@import url('../../css/buttons.css');  
+@import url('admin-table.css');
+@import url('bans.css');
+@import url('sidebar.css');
+@import url('ban-modal.css');
+@import url('stats.css');
+@import url('users.css');
+@import url('filter.css');
+html {
+    overflow-y: scroll;          
+    scrollbar-width: none; 
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    background: #e7e3d4;
+}
+
+
+.admin-layout {
+    display: flex;
+    flex:1;
+    background: #f5f7fb;    
+}
+
+.admin-content {
+    flex-grow: 1;
+    padding: 30px 45px;
+}

@@ -1,0 +1,115 @@
+.view-btn,
+.edit-btn,
+.delete-btn,
+.cancel-btn,
+.save-btn,
+.follow-btn,
+.comment-send,
+.save-edit-btn,
+#subscription-btn,
+.reply-form button,
+.login-link a,
+.unban-btn,
+.ban-btn,
+.user-stats-link,
+.close-btn,
+.show-btn,
+.hide-btn,
+.report-post-btn, .report-btn {
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+.report-btn{
+  margin-top: 0.5em;
+}
+.report-post-btn {
+  display: flex;
+  align-items: center;
+}
+.reply-btn {
+  margin-left: 6px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  font-size: 10px;
+}
+.edit-btn,
+.save-btn,
+.save-edit-btn,
+.follow-btn.follow,
+.comment-send,
+#subscription-btn.follow,
+.send-reply-btn,
+.login-link a,
+.ban-btn,
+.user-stats-link {
+  background-color: white;
+  color: #3b8beb;
+  border: 2px solid #3b8beb;
+}
+
+.view-btn,
+.cancel-btn,
+.follow-btn.unfollow,
+#subscription-btn.unfollow,
+.cancel-reply-btn,
+.reply-btn,
+.unban-btn,
+.close-btn,
+.show-btn,
+.hide-btn {
+  background-color: white;
+  color: #333;
+  border: 2px solid #333;
+}
+
+.delete-btn,
+.report-post-btn,
+.report-btn {
+  background-color: white;
+  color: #b23850;
+  border: 2px solid #b23850;
+}
+
+.edit-btn:hover,
+.save-btn:hover,
+.save-edit-btn:hover,
+.follow-btn.follow:hover,
+.comment-send:hover,
+#subscription-btn.follow:hover,
+.send-reply-btn:hover,
+.ban-btn:hover,
+.user-stats-link:hover{
+  background-color: #3b8beb;
+  color: white;
+}
+
+.delete-btn:hover,
+.report-post-btn:hover,.report-btn:hover  {
+  background-color: #b23850;
+  color: white;
+}
+
+.view-btn:hover,
+.cancel-btn:hover,
+.follow-btn.unfollow:hover,
+#subscription-btn.unfollow:hover,
+.cancel-reply-btn:hover,
+.reply-btn:hover,
+.unban-btn:hover,
+.close-btn:hover,
+.show-btn:hover,
+.hide-btn:hover {
+  background-color: #333;
+  color: white;
+}
+.subscription-btn-wrapper {
+  margin-top: 1em;
+}
+
+.report-post-btn.reported {
+  cursor: not-allowed;
+}

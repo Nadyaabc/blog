@@ -1,0 +1,230 @@
+/* === МОДАЛЬНОЕ ОКНО ЖАЛОБЫ === */
+@import url("buttons.css");
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.60);
+}
+
+.modal-content {
+    background: #ffffff;
+    margin: 8% auto;
+    padding: 0;
+    width: 90%;
+    max-width: 520px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+    animation: slideUp 0.4s ease-out;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #3b8beb, #1e70d8);
+    color: white;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 16px 16px 0 0;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.modal-header .close {
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.modal-header .close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: rotate(90deg);
+}
+
+.modal-body {
+    padding: 28px 24px;
+}
+
+.modal-body p {
+    margin: 0 0 14px;
+    color: #444;
+    font-size: 1.05rem;
+}
+
+#reportReason,
+#reportPostReason {
+    width: 95%;
+    padding: 14px 16px;
+    border: 1.5px solid #ced4da;
+    border-radius: 12px;
+    resize: vertical;
+    min-height: 110px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #fafbff;
+    resize: none;
+}
+
+#reportReason:focus,
+#reportPostReason:focus {
+    outline: none;
+    border-color: #3b8beb;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(59, 139, 235, 0.15);
+}
+
+.modal-actions {
+    margin-top: 24px;
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* Анимации появления */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 576px) {
+    .modal-content {
+        margin: 15% auto;
+        width: 94%;
+    }
+    .modal-header {
+        padding: 16px 18px;
+    }
+    .modal-header h3 {
+        font-size: 1.25rem;
+    }
+    .modal-actions {
+        flex-direction: column;
+    }
+    .modal-actions button {
+        width: 100%;
+    }
+}
+
+/* === Сетка медиа в посте === */
+.post-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.media-item {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.media-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.18);
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.3s;
+}
+
+.post-video {
+    width: 100%;
+    max-height: 500px;
+    border-radius: 14px;
+}
+
+/* === Лайтбокс (полноэкранный просмотр) === */
+.lightbox-overlay {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(12px);
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.lightbox-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.lightbox-image {
+    max-width: 94%;
+    max-height: 94vh;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    animation: zoomIn 0.4s ease;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 44px;
+    font-weight: bold;
+    cursor: pointer;
+    background: rgba(0,0,0,0.6);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    z-index: 10000;
+}
+
+.lightbox-close:hover {
+    background: #e74c3c;
+    transform: scale(1.1);
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}

@@ -1,0 +1,21 @@
+.user-ava {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #3b8beb;
+}
+.user-link {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.user-link:hover {
+    text-decoration: underline;
+    color: #155a9b;
+}
+.status{
+    font-size: 16px;
+}

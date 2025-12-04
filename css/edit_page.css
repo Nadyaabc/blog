@@ -1,0 +1,95 @@
+/* Небольшие стили для формы - можно вынести в css/profile.css */
+.edit-wrapper {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.form-row {
+  display: flex;
+  
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.form-col {
+  flex: 1;
+  min-width: 220px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.avatar-preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #e1e1e1;
+}
+.small-muted {
+  font-size: 13px;
+  color: #666;
+  margin-top: 6px;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+
+.remove-avatar {
+  background: transparent;
+  border: 0;
+  color: #c33;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  font-size: 13px;
+}
+.flash-success {
+  background: #e6ffed;
+  border: 1px solid #a8e6b8;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  color: #0a6e2b;
+}
+.flash-error {
+  background: #ffecec;
+  border: 1px solid #f5b7b7;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  color: #a10000;
+}
+.hint {
+  font-size: 13px;
+  color: #666;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.password-form{
+    display: flex;
+    flex-direction: column;
+}

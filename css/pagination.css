@@ -1,0 +1,30 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  padding: 8px 14px;
+  border: 1px solid #3b8beb;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #3b8beb;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  transition: 0.2s;
+}
+
+.page-btn:hover {
+  background-color: #eaeaea;
+}
+
+.page-btn.active {
+  background-color: #3b8beb;
+  color: #fff;
+  font-weight: bold;
+  cursor: default;
+}

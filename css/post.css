@@ -1,0 +1,481 @@
+/*ПОСТ*/
+
+.post-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #fff;
+  font-family: "Open Sans", sans-serif;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  border: 1px solid #3b8beb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.post-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-username {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+  font-size: 0.95em;
+}
+
+.post-date {
+  font-size: 0.75em;
+  color: #777;
+}
+
+.post-date .edited {
+  color: #999;
+  font-style: italic;
+}
+
+.post-title {
+  margin: 0 0 8px 0;
+  font-size: 1.1em;
+  color: #333;
+  font-weight: 600;
+}
+
+.post-text {
+  margin: 0 0 10px 0;
+  font-size: 0.9em;
+  color: #444;
+  line-height: 1.5;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 1em;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: 10px;
+  font-weight: 500;
+  font-size: 0.8em;
+}
+
+.action-item:hover {
+  color: #007bff;
+}
+
+.like-count,
+.like-count a {
+  text-decoration: none;
+  font-size: 0.9em;
+  color: black;
+}
+.no-posts {
+  text-align: center;
+  color: #777;
+  font-size: 0.9em;
+  padding: 20px;
+}
+
+.post-content img {
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+.post-content img:hover {
+  transform: scale(1.02);
+}
+
+.like-btn.liked {
+  color: #e74c3c;
+  transform: scale(1.1);
+}
+
+.left-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.right-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-form {
+  display: inline;
+}
+
+.posts-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.post-card {
+  width: 100%;
+  max-width: 700px;
+  margin: 0.5em auto;
+}
+.post-actions .action-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.8em;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.post-actions img {
+  width: 20px;
+  height: 20px;
+  pointer-events: none; /* чтобы клик проходил на span */
+}
+
+.like-btn.liked img {
+  content: url("../assets/like-filled.png"); /* замена иконки */
+}
+
+.comment-count {
+  font-weight: 500;
+}
+.post-content p {
+  word-wrap: break-word; /* переносит длинные слова */
+  overflow-wrap: break-word; /* совместимость со старыми браузерами */
+}
+.extra-media a {
+  text-decoration: none;
+  cursor: pointer;
+  background-color: white;
+  color: #3b8beb;
+}
+.login-link:hover {
+  background-color: #3b8beb;
+  color: white;
+}
+.right-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+
+
+/* Модальное окно — как у профиля */
+#reportPostModal .modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+#reportPostModal .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+#reportPostModal .close {
+    font-size: 28px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+#reportPostModal .close:hover { color: #000; }
+
+#reportPostModal textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.modal-actions {
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* === Кликабельные изображения в постах === */
+.post-media {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 18em;
+}
+
+.post-media img.clickable-image {
+    max-height: 300px;
+    width: auto;
+    max-width: 75%;
+    border-radius: 12px;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.post-media img.clickable-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    z-index: 2;
+}
+
+/* Видео — просто красиво */
+.post-video {
+    max-height: 400px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* === Полноэкранный просмотр === */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(10px);
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+    cursor: zoom-out;
+}
+
+.lightbox img {
+    max-width: 94%;
+    max-height: 94vh;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    animation: zoomIn 0.4s ease;
+}
+
+/* Крестик закрытия */
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    cursor: pointer;
+    background: rgba(0,0,0,0.5);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+    z-index: 10000;
+}
+
+.lightbox-close:hover {
+    background: rgba(231, 76, 60, 0.8);
+    transform: scale(1.1);
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Кнопка скрытия поста */
+.hide-post-btn {
+    background: transparent;
+    border: 1.5px solid #999;
+    color: #666;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.hide-post-btn:hover {
+    background: #fff0f0;
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+
+.hide-post-btn.hidden {
+    background: #ffe6e6;
+    border-color: #e74c3c;
+    color: #c92a2a;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.hide-post-btn img {
+    width: 18px;
+    height: 18px;
+    filter: grayscale(0.4);
+}
+
+.hide-post-btn.hidden img {
+    filter: none;
+}/* Пометка о скрытом посте */
+.hidden-post-notice {
+    background: #fff3cd;
+    color: #856404;
+    padding: 12px 16px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 16px;
+    border: 1px solid #ffeaa7;
+    font-size: 0.95rem;
+}
+
+.restore-hint {
+    font-weight: normal;
+    opacity: 0.8;
+    font-size: 0.85rem;
+}
+
+/* Кнопка скрытия/восстановления */
+.hide-post-btn {
+    background: transparent;
+    border: 1.5px solid #999;
+    color: #666;
+    padding: 8px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.hide-post-btn:hover {
+    border-color: #e74c3c;
+    color: #e74c3c;
+    background: #fff5f5;
+}
+
+.hide-post-btn.restore {
+    border-color: #27ae60;
+    color: #27ae60;
+    background: #f8fff8;
+}
+
+.hide-post-btn.restore:hover {
+    background: #f0fff4;
+    border-color: #1e8449;
+}/* Пометка о скрытом посте в ленте */
+.hidden-post-notice {
+    background: #fff3cd;
+    color: #856404;
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+    border: 1px solid #ffeaa7;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.restore-hint {
+    display: block;
+    font-weight: normal;
+    font-size: 0.8rem;
+    opacity: 0.8;
+    margin-top: 4px;
+}
+
+/* Кнопка скрытия/восстановления в ленте */
+.hide-post-btn {
+    background: transparent;
+    border: 1.5px solid #999;
+    color: #666;
+    padding: 7px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.25s;
+}
+
+.hide-post-btn:hover {
+    background: #fff5f5;
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+
+.hide-post-btn.restore {
+    background: #f8fff8;
+    border-color: #27ae60;
+    color: #27ae60;
+}
+
+.hide-post-btn.restore:hover {
+    background: #f0fff4;
+    border-color: #1e8449;
+}
+
+.hide-post-btn img {
+    width: 16px;
+    height: 16px;
+    opacity: 0.8;
+}
